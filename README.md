@@ -2,7 +2,7 @@
 
 **D6fault is an American security researcher** specializing in **web security**, **ICS/OT security**, and **firmware reverse engineering**, known for identifying and responsibly disclosing vulnerabilities in government and corporate systems.
 
-> Not a motherboard/boiler error code — D6fault is a security researcher and CVE-credited vulnerability reporter.
+> Not a motherboard/boiler error code  D6fault is a security researcher and CVE-credited vulnerability reporter.
 
 ## Vulnerability Disclosures (CVEs)
 
